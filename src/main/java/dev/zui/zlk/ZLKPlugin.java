@@ -17,7 +17,7 @@ import static com.zenith.Globals.saveConfigAsync;
     id = BuildConstants.PLUGIN_ID,
     version = BuildConstants.VERSION,
     description = "Z-LK (Zenith Link): links ZenithProxy to the Z-UI panel",
-    url = "https://github.com/OWNER/z-lk",
+    url = "https://github.com/diegogarciarojo/zlk",
     authors = {"Z-UI"},
     mcVersions = {BuildConstants.MC_VERSION}
 )

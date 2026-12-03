@@ -1,7 +1,7 @@
 # Z-LK — Zenith Link
 
 **Z-LK** es un plugin para [ZenithProxy](https://github.com/rfresh2/ZenithProxy) que enlaza cada proxy con el panel
-**[Z-UI](https://github.com/OWNER/z-ui)**. A ese enlace lo llamamos **zenlace**.
+**[Z-UI](https://github.com/diegogarciarojo/zui)**. A ese enlace lo llamamos **zenlace**.
 
 Con un zenlace activo, el panel:
 
@@ -23,7 +23,7 @@ Con un zenlace activo, el panel:
 
 ## Instalación
 
-1. Descarga `Z-LK-<versión>.jar` de [Releases](https://github.com/OWNER/z-lk/releases).
+1. Descarga `Z-LK-<versión>.jar` de [Releases](https://github.com/diegogarciarojo/zlk/releases).
 2. Cópialo a la carpeta `plugins/` que está junto al launcher de ZenithProxy.
 3. Reinicia ZenithProxy (no hay recarga en caliente de plugins).
 4. Comprueba que cargó: en el log aparece `Z-LK 1.0.0 loaded (not linked yet)`.
